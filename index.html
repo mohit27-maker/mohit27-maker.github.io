@@ -342,6 +342,39 @@
     #contact footer { grid-row:5; }
   }
   .wt-wrap > div { background:rgba(245,218,191,.85); border-radius:12px; padding:12px; }
+    @media (max-width:700px) {
+    html { scroll-padding-top:84px; }
+    #site > nav { padding:10px 16px; gap:8px; }
+    #site > nav > div { width:100%; display:flex; justify-content:space-between; align-items:center; font-size:.85rem; }
+    #site > nav a { margin-left:0; }
+    #site > nav .nav-cv { padding:6px 12px; }
+
+    /* Hero */
+    main { min-height:0; padding:20px 20px 0; }
+    main h1 { font-size:7.6vw; line-height:1.15; }
+    .panels { position:static; width:100%; height:auto; display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:24px; }
+    .panels .panel { overflow:hidden; border-radius:12px; min-height:150px; padding:0; display:flex; flex-direction:column; justify-content:flex-end; }
+    .panels .panel.panel:not(:last-child) { background-image:var(--img); background-size:100% auto; background-position:top; background-repeat:no-repeat; }
+    .panels .panel.panel span { position:static; transform:none; white-space:normal; font-size:12px; padding:8px 6px; }
+    .panels .panel:last-child { grid-column:1 / -1; min-height:52px; justify-content:center; background-image:none; }
+    #robot { position:static; height:200px; margin:8px -20px 0; align-self:stretch; }
+    #robot > div { height:200px !important; }
+
+    /* Pages */
+    #about, #skills, #projects, #contact { min-height:0; padding-top:28px; padding-bottom:28px; }
+
+    /* Projects */
+    #projects .fp-info { margin-top:4px; padding:0 20px; }
+    #projects .fp-info li, #projects .fp-info li.on { display:block; animation:none; border:1px solid; border-radius:8px; padding:8px 10px; margin-bottom:8px; font-size:.9rem; }
+    #projects .fp-arrow { display:block; width:36px; height:36px; font-size:1.4rem; }
+    #projects .fp-prev { left:22px; }
+    #projects .fp-next { left:calc(100% - 22px); }
+
+    /* Contact */
+    .ct-links p:has(b) { display:grid; grid-template-columns:80px 1fr; row-gap:6px; }
+    .ct-links b { min-width:0; }
+    #copy { grid-column:2; justify-self:start; }
+  }
 </style>
 <noscript><style>.cover { display:none; }</style></noscript>
 </head>
